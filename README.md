@@ -44,13 +44,17 @@
 
 ---
 
+---
+
 ## 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=C4A7E7&fire=C4A7E7&currStreakLabel=C4A7E7" />
+<img src="https://streak-stats.demolab.com?user=PrabhaniKlahara&theme=tokyonight&hide_border=true&background=0D1117&ring=C4A7E7&fire=C4A7E7&currStreakLabel=C4A7E7&date_format=M%20j%5B%2C%20Y%5D" />
 
 </div>
+
+---
 
 ---
 
