@@ -49,19 +49,21 @@
 
 <div align="center">
 
-<a href="https://github.com/PrabhaniKlahara/student-study-planner">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=student-study-planner&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/PrabhaniKlahara/car-sales-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=car-sales-management-system&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/PrabhaniKlahara/ANDtr">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=ANDtr&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/PrabhaniKlahara/day-planner">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=day-planner&theme=tokyonight&hide_border=true" />
 </a>
 
+<a href="https://github.com/PrabhaniKlahara/portfolio">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=portfolio&theme=tokyonight&hide_border=true" />
+</a>
+
 </div>
+
+---
 
 ---
 
