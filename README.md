@@ -36,25 +36,34 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=c4a7e7&icon_color=c4a7e7&bg_color=0d1117" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=PrabhaniKlahara&show_icons=true&theme=tokyonight&hide_border=true&title_color=c4a7e7&icon_color=c4a7e7&bg_color=0d1117&include_all_commits=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=c4a7e7&bg_color=0d1117" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrabhaniKlahara&layout=compact&theme=tokyonight&hide_border=true&title_color=c4a7e7&bg_color=0d1117&langs_count=8" />
 
 </div>
 
 ---
 
----
 
 ## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPOSITORY&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/PrabhaniKlahara/student-study-planner">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=student-study-planner&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/PrabhaniKlahara/car-sales-management-system">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=car-sales-management-system&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/PrabhaniKlahara/day-planner">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=PrabhaniKlahara&repo=day-planner&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
+
+---
 
 ---
 
